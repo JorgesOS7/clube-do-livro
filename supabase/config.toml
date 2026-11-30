@@ -1,0 +1,22 @@
+project_id = "clube-do-livro"
+
+[api]
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/convite"]
+enable_signup = false
+
+[auth.email]
+# Provedor de e-mail ligado (login por senha). O cadastro público segue desligado em [auth] enable_signup.
+enable_signup = true
+enable_confirmations = false
+
+[functions.manage-members]
+verify_jwt = true
