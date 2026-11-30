@@ -1,0 +1,13 @@
+{
+  "name": "clube-do-livro",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "test": "pnpm --filter web test",
+    "lint": "pnpm --filter web lint"
+  },
+  "devDependencies": {
+    "supabase": "^3.4.0"
+  }
+}
